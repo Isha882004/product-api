@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "description": "",
+        "price": 45000,
+        "quantity": 5
+    },
+    {
+        "id": 2,
+        "name": "tv",
+        "description": "",
+        "price": 500000,
+        "quantity": 5
+    },
+    {
+        "id": 3,
+        "name": "Monitor",
+        "description": "24 inch LED",
+        "price": 12000,
+        "quantity": 6
+    },
+    {
+        "id": 4,
+        "name": "Keyboard",
+        "description": "Mechanical keyboard",
+        "price": 3000,
+        "quantity": 10
+    }
+]
